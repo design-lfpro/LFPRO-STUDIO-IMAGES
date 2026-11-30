@@ -1,6 +1,6 @@
 # Campanha NATAL — LF PRO
 
-Status: proposta (aguardando aprovação da cliente).
+Status: **paleta aprovada pela cliente** (nov/2026).
 
 ## Paleta
 
