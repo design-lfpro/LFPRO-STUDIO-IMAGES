@@ -21,6 +21,11 @@ hero Candy + Blend Cream + Classic + Essential Mauve (v3), Classic Lips Rose com
 6. Bloco final obrigatório: `never typed-letter logos, never added or garbled text, never write product names on the packaging`.
 7. Descrever o acabamento externo quando o modelo erra (ex.: Cream Color = estojo **preto** brilhante, dourado só por dentro).
 8. 1 imagem por vez, 2k (75 créditos). 4k = 150.
+9. **Potes de pó (Soft Eye / Soft Finish):** incluir como referência uma foto da própria marca em que o monograma da tampa
+   apareça grande e nítido (ex.: `_research/referencias/po-pote-inclinado-pose-ref.png`). Sem ela, o modelo tende a
+   redesenhar o LF como letras serifadas.
+10. **Mudar só o tamanho** de um objeto numa edição não funciona (o modelo repete a imagem): definir a escala já na
+    geração do zero, com a relação ao item âncora ("o topo do pote chega ao terço superior do tubo").
 
 ## Template
 
