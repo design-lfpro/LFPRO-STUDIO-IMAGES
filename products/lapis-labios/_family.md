@@ -41,6 +41,17 @@ Lápis gel labial preto slim. Tons: Caramelo, Chocolate, Magenta. Também aparec
 LF PRO lip pencil identity lock: matte black pencil, gold text "LÁPIS PARA LÁBIOS", gold LF monogram, color tip matching shade, sharpened tip, black cap beside. Off-white background. Photorealistic.
 ```
 
+## LOCK — Ponta (validado pelo cliente 2026-12-01)
+
+A ponta **não é de lápis comum**. Em escada, a partir do corpo:
+1. Corpo preto fosco termina num **degrau**;
+2. **Colar preto curto em tronco de cone** (mais estreito que o corpo), com **filete claro fino** na borda inferior e na superior;
+3. **Ponta pequena cônica na cor do tom** saindo do colar.
+
+Nunca: madeira clara exposta, cone longo contínuo de lápis apontado, grafite cinza.
+
+**No prompt NÃO usar as palavras "lápis"/"pencil"** (puxam lápis genérico). Descrever como "slim product" + ponta em escada acima, e mandar copiar o texto impresso letra a letra do packshot. Mais confiável ainda: usar um **recorte só da ponta** do packshot `01.png` como referência extra.
+
 ## Anti-patterns
 
 - Não confundir com lápis de olhos
