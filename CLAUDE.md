@@ -19,6 +19,8 @@ Framework + squad OpenSquad para gerar vídeos de **estúdio product-hero** a pa
 6. **Modelos LOCK V1:** stills = **Google Nano Banana** (`imagen-nano-banana-2` @ 2k); vídeo = **Seedance 1.5 Pro** (Draft teste / 720p entrega). Ver `brand-dna/01-modelos-magnific.md`.
 7. **FFmpeg** fecha master 9:16; IA gera clipes atômicos 4–8s.
 8. Responder em **PT-BR**; prompts de imagem/vídeo em **EN**.
+9. **Nunca gerar nada sem perguntar antes.** Antes de QUALQUER geração no Magnific (imagem, vídeo, áudio, edição, upscale — tudo que gasta crédito), mostrar ao usuário o plano (modelo, referências, prompt, custo estimado) e **esperar o "ok" explícito**. Uploads de referência não precisam de aprovação; gerações sim.
+10. **Uma geração por vez.** Sempre `count: 1`, uma chamada de cada vez. Mostrar o resultado, esperar o feedback do usuário e só então propor a próxima. Nunca gerar variações em lote nem disparar gerações em paralelo, a menos que o usuário peça explicitamente naquela conversa.
 
 ## Onde está o quê
 
