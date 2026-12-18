@@ -99,6 +99,22 @@ optional soft powder dust drift, no face, packaging only if partial in frame wit
 - Pote de vidro âmbar genérico  
 - Aplicar pó em olho full-face (T5)
 
+## Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+- **Posicionamento:** "pó ultrafino para a área dos olhos" / "a região dos olhos pede um pó diferente" (o site também diz "ideal para todo o rosto"; as duas mensagens valem)
+- Textura **ultrafina e ultramicronizada**
+- **Antiflash** / não estoura no flash
+- Fórmula **translúcida** / translucidez; "translúcido em todos os tons"
+- Três tonalidades que **preservam a cor original da maquiagem** e proporcionam uma selagem invisível, **sem acinzentar a pele**; **sem adicionar cor à maquiagem**
+- **Polímeros apolares** na fórmula
+- **Não pesa · não acumula · não cria camadas visíveis**
+- Sela e suaviza visualmente as linhas de expressão; selagem delicada
+- Esponja exclusiva de aplicação
+- Selos: **produto vegano · dermatologicamente testado · cruelty free · livre de parabenos**
+- "Efeito Photoshop na vida real" (tom de campanha)
+
 ## Notas pipeline V1
 
 - Golden path recomendado: `po-soft-eye-claro` T1 12s  

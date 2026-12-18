@@ -60,6 +60,14 @@ Paleta Cream Color **Toffee** — duo de contornos cremosos. Ver DNA: [[_family|
 - Construção gradual; acabamento naturalmente difuso
 - Mesmos ativos da linha Cream Color
 
+## Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+- Subtons frios
+- Cor 01: **Marrom Suave** · Cor 02: **Marrom Rosado Profundo**
+- Efeito sombra natural; definição suave e sofisticada
+
 ## Prompt anchors (EN)
 
 ### T1 — product hero

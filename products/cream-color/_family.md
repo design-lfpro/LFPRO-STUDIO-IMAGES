@@ -93,6 +93,18 @@ Fórmula cremosa ultrafina, efeito **segunda pele**, alta pigmentação com cons
 
 **Contorno Toffee:** subtons **frios** — sombras naturais sem aspecto acinzentado/esverdeado artificial.
 
+## Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+Benefício atribuído a cada ativo ("Muito além da cor: uma formulação de alta performance"):
+- **Cera de Carnaúba Brasileira:** estabilidade e resistência da fórmula
+- **Manteiga de Cacau:** textura cremosa e espalhabilidade uniforme
+- **Vitamina E:** ação antioxidante e conforto durante o uso
+- **Silicones Elastoméricos:** toque aveludado e acabamento segunda pele
+
+Nomes das cores dos duos de contorno: ver fichas Cocoa e Toffee.
+
 ## Prompt anchors da família (EN)
 
 ### Packaging lock (shared)

@@ -39,6 +39,15 @@ long wear claims in gold, 30ml, foundation swatch matching shade, preserve all t
 - Before/after de pele (T5)
 - Errar tom do swatch vs cor-XX
 
+## Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+- **Vegana · sem parabenos · sem petrolatos**
+- Fórmula profissional com cobertura ajustável / construível
+- Ácido Hialurônico & Vitamina E; ativos antipoluição
+- Acabamento Soft Matte; longa duração
+
 ## Notas
 
 Cada `base-soft-matte-cor-XX.md` especializa **cor do swatch/fórmula**. Packaging idêntico.

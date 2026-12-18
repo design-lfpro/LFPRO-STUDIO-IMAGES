@@ -60,6 +60,14 @@ Paleta Cream Color **Cocoa** — duo de contornos cremosos. Ver DNA: [[_family|C
 - Textura segunda pele; construção gradual; acabamento naturalmente difuso
 - Mesmos ativos da linha Cream Color
 
+## Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+- **Subtons quentes** (forma usada nas redes; equivale a "neutro aquecidos" do site)
+- Cor 01: **Marrom Terroso** · Cor 02: **Marrom Profundo**
+- Efeito bronzeado natural; mais calor e dimensão para a pele
+
 ## Prompt anchors (EN)
 
 ### T1 — product hero

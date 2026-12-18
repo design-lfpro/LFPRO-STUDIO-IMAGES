@@ -18,7 +18,7 @@ handles:
 
 # Essential Lips — DNA de família
 
-Linha de **batom líquido matte** LF PRO, 8 tons. **Correção 2026-09-08:** o produto NÃO é gloss — é fórmula líquida de acabamento **matte/aveludado**. O líquido parece brilhante *dentro do tubo de vidro/plástico* (reflexo natural de qualquer líquido), mas **seca matte na pele — sem brilho, sem sheen espelhado nos lábios**. Nunca gerar lábios brilhantes/glossy com este produto. **Produto novo — ainda não publicado em lfpro.com.br**, catalogado a partir de fotos de produto internas (Google Drive LF PRO, pasta "FOTO PRODUTO / SITE"), sem página no site ainda. SKU, preço e claims oficiais **não existem publicamente ainda** — não inventar, aguardar cadastro Shopify.
+Linha de **batom líquido matte** LF PRO, 8 tons. **Correção 2026-09-08:** o produto NÃO é gloss — é fórmula líquida de acabamento **matte/aveludado**. O líquido parece brilhante *dentro do tubo de vidro/plástico* (reflexo natural de qualquer líquido), mas **seca matte na pele — sem brilho, sem sheen espelhado nos lábios**. Nunca gerar lábios brilhantes/glossy com este produto. **Produto novo — ainda não publicado em lfpro.com.br**, catalogado a partir de fotos de produto internas (Google Drive LF PRO, pasta "FOTO PRODUTO / SITE"), sem página no site ainda. SKU, preço e body_text **não existem publicamente ainda** — não inventar; usar só os claims aprovados pelo cliente (seção Claims) até o cadastro Shopify.
 
 ## Escala real (proporção) — NUNCA inflar o tamanho
 
@@ -72,8 +72,17 @@ Linha de **batom líquido matte** LF PRO, 8 tons. **Correção 2026-09-08:** o p
 
 ## Claims (site — sem inventar)
 
-- **Nenhum claim oficial disponível ainda** — produto sem página publicada em lfpro.com.br no momento do cadastro (2026-09-04)
-- Não escrever bullets de benefício até termos body_text real da ficha/site
+- Ainda sem body_text do site (produto sem página publicada em lfpro.com.br no cadastro de 2026-09-04). Por enquanto valem só os claims aprovados abaixo.
+
+### Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+- **Batom líquido soft matte**
+- **8 cores**
+- Pigmentação intensa / alta pigmentação
+- Textura confortável e acabamento aveludado que valoriza os lábios
+- "A intensidade da cor com a elegância do matte"
 
 ## Prompt anchors (EN) — família
 
@@ -95,5 +104,5 @@ LF PRO Essential Lips liquid matte lipstick tube identity lock: SMALL slim cylin
 ## Notas V1
 
 - 8 assets (`01.png` por handle), origem: Google Drive interno LF PRO (pasta FOTO PRODUTO / SITE), fotos datadas 2026-08-21 a 2026-08-27
-- Pendências para completar cadastro: SKU, preço, URL do produto, claims oficiais (body_text), textura/swatch macro
+- Pendências para completar cadastro: SKU, preço, URL do produto, body_text do site, textura/swatch macro
 - Ver fichas individuais por tom: [[essential-lips-beige]], [[essential-lips-rose]], [[essential-lips-blush]], [[essential-lips-malt]], [[essential-lips-mauve]], [[essential-lips-clay]], [[essential-lips-carmim]], [[essential-lips-wine]]

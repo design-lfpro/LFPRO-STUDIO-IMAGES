@@ -180,6 +180,16 @@ Fonte: `body_text` Shopify.
 
 ---
 
+## Claims aprovados pelo cliente (redes sociais)
+
+> Aprovados pelo cliente em 18/12/2026, na revisão dos posts de dez/26–jan/27. Valem como claims oficiais, ao lado dos do site.
+
+- **Baixa porosidade** (forma usada nas redes; o site diz "não porosa")
+- **Textura ultramacia**
+- Expansão de até 2,5 vezes
+- Aplicação uniforme e delicada
+- Versatilidade para produtos em pó e cremosos
+
 ## Notas V1
 
 - Forma 3D é o QA principal: se parecer blender genérico, **rejeitar**.
